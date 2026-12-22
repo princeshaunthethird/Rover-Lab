@@ -1,0 +1,4 @@
+basin {"valueIteration":{"episodes":500,"seed":42,"successes":455,"failures":45,"timeouts":0,"successRate":0.91,"meanReturn":14.909200000000002,"meanSteps":18.628},"shortestPath":{"episodes":500,"seed":42,"successes":448,"failures":52,"timeouts":0,"successRate":0.896,"meanReturn":14.389200000000002,"meanSteps":18.418}}
+ridge {"valueIteration":{"episodes":500,"seed":42,"successes":500,"failures":0,"timeouts":0,"successRate":1,"meanReturn":17.70039999999999,"meanSteps":17.566},"shortestPath":{"episodes":500,"seed":42,"successes":488,"failures":12,"timeouts":0,"successRate":0.976,"meanReturn":16.9468,"meanSteps":16.652}}
+crater {"valueIteration":{"episodes":500,"seed":42,"successes":495,"failures":5,"timeouts":0,"successRate":0.99,"meanReturn":17.295400000000015,"meanSteps":23.666},"shortestPath":{"episodes":500,"seed":42,"successes":380,"failures":120,"timeouts":0,"successRate":0.76,"meanReturn":9.591199999999999,"meanSteps":15.428}}
+All MDP checks passed.
