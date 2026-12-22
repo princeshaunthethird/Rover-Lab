@@ -30,11 +30,24 @@ You can play the simulator yourself, watch the AI control the rover, adjust its 
 ### Try it in 60 seconds
 
 1. Choose a terrain: Dust Basin, Rocky Ridge or Crater Crossing.
-2. Click **Step** to see one decision, or **Run policy** to let the AI navigate.
+2. Click **Take one step** to see one decision, or **Auto-run** to let the AI navigate slowly.
 3. Observe the arrows and numbers. Each arrow recommends an action; each number estimates the value of a state.
 4. Change the movement slip or hazard penalty. Notice that the preferred route can change.
 5. Select **Shortest-path baseline** and compare its behaviour against value iteration.
 6. Click **Run 500 episodes per policy** to collect experimental evidence.
+
+### Learn the maths interactively
+
+The live **Decision lab** explains each decision using the simulator's real calculations:
+
+- Inspect all four actions and compare their expected discounted returns.
+- Expand any action into its possible next states, transition probabilities, immediate rewards, discounted future values and probability-weighted contributions.
+- See the exact Bellman substitution, the action selected by the actual controller, the sampled random number, the interval it falls into and the observed reward.
+- Review previous decisions or preview the next one. Follow the actual discounted return separately from the model's expected value.
+
+The **Planning lab** shows how the estimates are built before the rover moves. Click a cell or select it from the dropdown, then scrub through the Bellman sweeps from zero to the final estimate. Each sweep uses the previous sweep's values, shows the four action values and reports the convergence residual across the map. Try changing the slip probability, discount factor or hazard penalty to see how these calculations change.
+
+The numerical explanations are computed from the same transition model as the simulator; no example values are hard-coded. Tests compare the teaching sweep history and the greedy actions with the actual solver.
 
 ## Coursework background and publication restrictions
 
@@ -451,6 +464,7 @@ flowchart LR
 
 | File | Purpose |
 |---|---|
+| `learning.mjs` | Live action-value breakdowns and Bellman sweep history for the teaching panels |
 | `mdp.mjs` | MDP model, value iteration, shortest-path baseline and seeded simulation |
 | `app.mjs` | Mission controls, state-value overlays and experiment visualisation |
 | `index.html` | Responsive browser interface, without external JavaScript dependencies |
